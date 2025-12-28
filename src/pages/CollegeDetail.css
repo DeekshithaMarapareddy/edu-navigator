@@ -1,0 +1,107 @@
+:root {
+  --primary: #6a0dad;
+  --secondary: #c9a6ff;
+}
+
+/* Container */
+.college-detail-container {
+  padding: 40px;
+  background: #f7f2ff;
+  min-height: 100vh;
+}
+
+/* Header */
+.header-section {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.college-logo {
+  width: 100px;
+  height: auto;
+}
+
+.college-name {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--primary);
+  text-align: center;
+  width: 100%;
+}
+
+.college-location {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 18px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 25px 0;
+}
+
+.tab {
+  padding: 10px 22px;
+  border-radius: 8px;
+  border: 2px solid var(--primary);
+  background: white;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--primary);
+  transition: 0.3s;
+}
+
+.tab:hover {
+  background: var(--secondary);
+  color: white;
+}
+
+.tab.active {
+  background: var(--primary);
+  color: white;
+}
+
+/* Content Panel */
+.tab-content {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  animation: fade 0.3s ease-in-out;
+}
+
+@keyframes fade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* Bar Chart */
+.chart {
+  margin-top: 30px;
+  display: flex;
+  align-items: flex-end;
+  gap: 25px;
+  justify-content: center;
+}
+
+.bar {
+  text-align: center;
+}
+
+.fill {
+  width: 65px;
+  border-radius: 8px 8px 0 0;
+  background: var(--secondary);
+}
+
+.bar span {
+  display: block;
+  margin-top: 10px;
+  font-size: 15px;
+}
